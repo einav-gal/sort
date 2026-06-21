@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tincan xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://projecttincan.com/tincan.xsd">
+	<activities>
+		<activity id="urn:articulate:storyline:6cKo85Q1WbD" type="http://adlnet.gov/expapi/activities/course">
+			<name lang="und">drag&amp;Drop-Chap4Unit9_1_v3</name>
+			<description lang="und" />
+			<launch lang="und">index_lms.html</launch>
+		</activity>
+		<activity id="urn:articulate:storyline:6cKo85Q1WbD/5qoEgSH2O9T" type="http://adlnet.gov/expapi/activities/module">
+			<name lang="und">שאלות</name>
+			<description lang="und">שאלות</description>
+		</activity>
+		<activity id="urn:articulate:storyline:6cKo85Q1WbD/5qoEgSH2O9T/6lmIVNTcjyG" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+			<name lang="und">Drag and Drop</name>
+			<description lang="und">Drag and Drop</description>
+			<interactionType>matching</interactionType>
+			<correctResponsePatterns>
+				<correctResponsePattern>statement_6Tx6k5md5Nd[.]choice_6MGnfmzo6DP</correctResponsePattern>
+				<correctResponsePattern>statement_6Tx6k5md5Nd[.]choice_6KuM3EIJCJU</correctResponsePattern>
+				<correctResponsePattern>statement_6Tx6k5md5Nd[.]choice_5zMhYbMIBdq</correctResponsePattern>
+				<correctResponsePattern>statement_5Uw9zB8Pwwq[.]choice_5dlkmIOMNGn</correctResponsePattern>
+				<correctResponsePattern>statement_6Tx6k5md5Nd[.]choice_6e7pEZoWzwY</correctResponsePattern>
+				<correctResponsePattern>statement_5Uw9zB8Pwwq[.]choice_6YZbJGVi9A2</correctResponsePattern>
+				<correctResponsePattern>statement_5Uw9zB8Pwwq[.]choice_5a6GiKfC737</correctResponsePattern>
+				<correctResponsePattern>statement_5Uw9zB8Pwwq[.]choice_6oGvprruk4O</correctResponsePattern>
+			</correctResponsePatterns>
+			<source>
+				<component>
+					<id>statement_6Tx6k5md5Nd</id>
+					<description lang="und">אז - Rectangle</description>
+				</component>
+				<component>
+					<id>statement_5Uw9zB8Pwwq</id>
+					<description lang="und">היום - Rectangle</description>
+				</component>
+			</source>
+			<target>
+				<component>
+					<id>choice_6MGnfmzo6DP</id>
+					<description lang="und">Rectangle 1 - רק צלמים מקצועיים ידעו איך לצלם ולהדפיס תמונות.</description>
+				</component>
+				<component>
+					<id>choice_6KuM3EIJCJU</id>
+					<description lang="und">Rectangle 8 - הצילום לקח הרבה זמן, מי שהצטלם היה צריך לשבת או לעמוד בלי לזוז.</description>
+				</component>
+				<component>
+					<id>choice_5zMhYbMIBdq</id>
+					<description lang="und">Rectangle 2 - בכל פילם היה מקום למעט תמונות, ולכן אנשים חשבו טוב מה כדאי לצלם.</description>
+				</component>
+				<component>
+					<id>choice_5dlkmIOMNGn</id>
+					<description lang="und">Rectangle 4 - כל אחד יכול לצלם ולהצטלם באמצעות הטלפון החכם.</description>
+				</component>
+				<component>
+					<id>choice_6e7pEZoWzwY</id>
+					<description lang="und">Rectangle 3 - היה צריך לחכות ימים ואפילו שבועות כדי לראות את התמונה.</description>
+				</component>
+				<component>
+					<id>choice_6YZbJGVi9A2</id>
+					<description lang="und">Rectangle 5 - אפשר לצלם הרבה תמונות ברגע.</description>
+				</component>
+				<component>
+					<id>choice_5a6GiKfC737</id>
+					<description lang="und">Rectangle 6 - אפשר לצלם כמה תמונות שרוצים.</description>
+				</component>
+				<component>
+					<id>choice_6oGvprruk4O</id>
+					<description lang="und">Rectangle 7 - אפשר לראות מייד את התמונה שצילמנו.</description>
+				</component>
+			</target>
+		</activity>
+	</activities>
+</tincan>
